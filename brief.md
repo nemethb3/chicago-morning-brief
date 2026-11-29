@@ -1,82 +1,84 @@
-# Chicago Morning Brief: Sat Nov 28, 2026
+# Chicago Morning Brief: Sun Nov 29, 2026
 
-Chicago logged 28,299 requests to 311 from Sun Nov 22, 2026 to Sat Nov 28, 2026. The busiest day was Tue Nov 24, 2026 with 5,812 requests.
+Chicago logged 27,195 requests to 311 from Mon Nov 23, 2026 to Sun Nov 29, 2026. The busiest day was Tue Nov 24, 2026 with 5,812 requests.
 
 ## Day by day
 
 | Date | High (°F) | Low (°F) | Precip (mm) | Requests | Top request type | Top type count | Open |
 |---|---:|---:|---:|---:|---|---:|---:|
-| Sun Nov 22, 2026 | 55.9 | 35.2 | 1.8 | 3,657 | Aircraft Noise Complaint | 1,127 | 515 |
-| Mon Nov 23, 2026 | 41.9 | 30.0 | 0.0 | 5,123 | Aircraft Noise Complaint | 801 | 1,067 |
-| Tue Nov 24, 2026 | 40.3 | 28.8 | 0.0 | 5,812 | Aircraft Noise Complaint | 2,223 | 1,044 |
-| Wed Nov 25, 2026 | 41.7 | 33.3 | 0.0 | 5,154 | Aircraft Noise Complaint | 1,765 | 1,039 |
-| Thu Nov 26, 2026 | 43.9 | 39.4 | 12.7 | 3,240 | Aircraft Noise Complaint | 1,304 | 392 |
-| Fri Nov 27, 2026 | 44.2 | 33.8 | 9.7 | 4,080 | Aircraft Noise Complaint | 811 | 1,017 |
-| Sat Nov 28, 2026 | 49.1 | 33.3 | 0.0 | 1,233 | Aircraft Noise Complaint | 304 | 369 |
+| Mon Nov 23, 2026 | 41.9 | 30.0 | 0.0 | 5,123 | Aircraft Noise Complaint | 801 | 1,065 |
+| Tue Nov 24, 2026 | 40.3 | 28.8 | 0.0 | 5,812 | Aircraft Noise Complaint | 2,223 | 1,042 |
+| Wed Nov 25, 2026 | 41.7 | 33.3 | 0.0 | 5,154 | Aircraft Noise Complaint | 1,765 | 1,038 |
+| Thu Nov 26, 2026 | 43.9 | 39.4 | 12.7 | 3,240 | Aircraft Noise Complaint | 1,304 | 390 |
+| Fri Nov 27, 2026 | 44.2 | 33.8 | 9.7 | 4,080 | Aircraft Noise Complaint | 811 | 1,005 |
+| Sat Nov 28, 2026 | 51.6 | 33.3 | 0.0 | 3,565 | Aircraft Noise Complaint | 958 | 1,122 |
+| Sun Nov 29, 2026 | 45.9 | 35.2 | 2.6 | 221 | Aircraft Noise Complaint | 14 | 62 |
 
 ## Top request types this week
 
 Not counting "311 INFORMATION ONLY CALL".
 
-1. Aircraft Noise Complaint: 8,335
+1. Aircraft Noise Complaint: 7,876
 2. Tree Trim Request (NO LONGER BEING ACCEPTED): 868
-3. Abandoned Vehicle Complaint: 660
-4. Graffiti Removal Request: 645
-5. Garbage Cart Maintenance: 625
+3. Abandoned Vehicle Complaint: 635
+4. Graffiti Removal Request: 631
+5. Garbage Cart Maintenance: 618
 
 ## Open and closed
 
-19.2% of this week's requests are still open (5,443) and 80.8% are closed (22,856).
+21.0% of this week's requests are still open (5,724) and 79.0% are closed (21,471).
 
 ## Weather
 
-The rainiest day was Thu Nov 26, 2026 with 12.7 mm. The warmest day was Sun Nov 22, 2026 with a high of 55.9°F.
+The rainiest day was Thu Nov 26, 2026 with 12.7 mm. The warmest day was Sat Nov 28, 2026 with a high of 51.6°F.
 
 ## Trends
 
-From the committed history in `data/history/`: 17 complete days, Wed Nov 11, 2026 to Fri Nov 27, 2026.
+From the committed history in `data/history/`: 18 complete days, Wed Nov 11, 2026 to Sat Nov 28, 2026.
 
-- Today so far (Sat Nov 28, 2026): 1,233 requests. This is partial; the day joins history once it is complete.
-- Latest complete day (Fri Nov 27, 2026): 4,080 requests.
-- 7-day total (Sat Nov 21, 2026 to Fri Nov 27, 2026): 31,262 requests.
-- Day over day: +25.9% (Fri Nov 27, 2026, 4,080 vs Thu Nov 26, 2026, 3,240).
-- Week over week: -23.1% (Fri Nov 27, 2026, 4,080 vs Fri Nov 20, 2026, 5,307).
-- No 30-day trend yet: history covers 17 complete days.
+- Today so far (Sun Nov 29, 2026): 221 requests. This is partial; the day joins history once it is complete.
+- Latest complete day (Sat Nov 28, 2026): 3,565 requests.
+- 7-day total (Sun Nov 22, 2026 to Sat Nov 28, 2026): 30,631 requests.
+- Day over day: -12.6% (Sat Nov 28, 2026, 3,565 vs Fri Nov 27, 2026, 4,080).
+- Week over week: -15.0% (Sat Nov 28, 2026, 3,565 vs Sat Nov 21, 2026, 4,196).
+- No 30-day trend yet: history covers 18 complete days.
 
 ### Type movers
 
-Week over week compares Fri Nov 27, 2026 with Fri Nov 20, 2026; day over day compares it with Thu Nov 26, 2026. Only types with at least 20 requests from Sat Nov 21, 2026 to Fri Nov 27, 2026 are included. "Aircraft Noise Complaint" and "311 INFORMATION ONLY CALL" are left out.
+Week over week compares Sat Nov 28, 2026 with Sat Nov 21, 2026; day over day compares it with Fri Nov 27, 2026. Only types with at least 20 requests from Sun Nov 22, 2026 to Sat Nov 28, 2026 are included. "Aircraft Noise Complaint" and "311 INFORMATION ONLY CALL" are left out.
 
 **Gainers**
 
 | Type | 7-day count | Week over week | Day over day |
 |---|---:|---:|---:|
-| Water On Street Complaint | 70 | +2150.0% | +4400.0% |
-| Water in Basement Complaint | 47 | +700.0% | +166.7% |
-| Tree Emergency | 130 | +388.9% | +175.0% |
-| Sign Repair Request - One Way Sign | 39 | +350.0% | +350.0% |
-| Missed Garbage Pick-Up Complaint | 220 | +127.3% | +257.1% |
+| Vacant/Abandoned Building Complaint | 57 | +350.0% | +125.0% |
+| Low Water Pressure Complaint | 30 | +300.0% | -60.0% |
+| Water in Basement Complaint | 53 | +300.0% | -50.0% |
+| Missed Garbage Pick-Up Complaint | 234 | +200.0% | -58.0% |
+| No Water Complaint | 65 | +150.0% | +25.0% |
 
 **Decliners**
 
 | Type | 7-day count | Week over week | Day over day |
 |---|---:|---:|---:|
-| Graffiti Removal Request | 747 | -83.9% | +140.7% |
-| Water Lead Test Visit Request | 21 | -75.0% | +0.0% |
-| Cab Feedback | 61 | -69.2% | +166.7% |
-| Sewer Cleaning Inspection Request | 91 | -66.7% | +400.0% |
-| E-Scooter Parking Complaint | 91 | -65.6% | +10.0% |
+| Consumer Fraud Complaint | 27 | -100.0% | -100.0% |
+| Divvy Bike Parking Complaint | 20 | -94.1% | -66.7% |
+| Street Light Pole Damage Complaint | 82 | -62.5% | -82.4% |
+| Street Cleaning Request | 147 | -61.3% | -42.9% |
+| Check for Leak | 132 | -60.0% | -74.2% |
+
+1 type(s) had no requests on Sat Nov 21, 2026, so no percent change can be computed and they are left out.
 
 ## Neighborhoods
 
-Top community areas from Sat Nov 21, 2026 to Fri Nov 27, 2026 (7 complete days from history). Shares are of the 20,760 service requests in that span that have a community area (not counting "311 INFORMATION ONLY CALL").
+Top community areas from Sun Nov 22, 2026 to Sat Nov 28, 2026 (7 complete days from history). Shares are of the 20,081 service requests in that span that have a community area (not counting "311 INFORMATION ONLY CALL").
 
-1. O'Hare (area 76): 9,676 requests, 46.6%
-2. West Town (area 24): 501 requests, 2.4%
-3. Logan Square (area 22): 435 requests, 2.1%
-4. Lake View (area 6): 401 requests, 1.9%
-5. Austin (area 25): 369 requests, 1.8%
+1. O'Hare (area 76): 9,051 requests, 45.1%
+2. West Town (area 24): 440 requests, 2.2%
+3. Lake View (area 6): 404 requests, 2.0%
+4. Logan Square (area 22): 392 requests, 2.0%
+5. Austin (area 25): 365 requests, 1.8%
 
 ---
 
-Generated Sat Nov 28, 2026 at 1:25 PM Chicago time (CST). Today's count (Sat Nov 28, 2026) is partial because the day is not over yet. These numbers refresh daily.
+Generated Sun Nov 29, 2026 at 1:47 PM Chicago time (CST). Today's count (Sun Nov 29, 2026) is partial because the day is not over yet. These numbers refresh daily.
