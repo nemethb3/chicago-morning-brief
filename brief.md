@@ -1,42 +1,39 @@
-# Chicago Morning Brief: Sun Dec 6, 2026
+# Chicago Morning Brief: Mon Dec 7, 2026
 
-Chicago logged 31,313 requests to 311 from Mon Nov 30, 2026 to Sun Dec 6, 2026. The busiest day was Thu Dec 3, 2026 with 6,035 requests.
+Chicago logged 24,670 requests to 311 from Tue Dec 1, 2026 to Sat Dec 5, 2026. The busiest day was Thu Dec 3, 2026 with 6,035 requests.
 
 ## Day by day
 
 | Date | High (°F) | Low (°F) | Precip (mm) | Requests | Top request type | Top type count | Open |
 |---|---:|---:|---:|---:|---|---:|---:|
-| Mon Nov 30, 2026 | 39.7 | 31.1 | 0.0 | 4,770 | Aircraft Noise Complaint | 635 | 1,101 |
-| Tue Dec 1, 2026 | 43.9 | 31.1 | 0.0 | 5,276 | Aircraft Noise Complaint | 1,248 | 1,055 |
+| Tue Dec 1, 2026 | 43.9 | 31.1 | 0.0 | 5,276 | Aircraft Noise Complaint | 1,248 | 1,057 |
 | Wed Dec 2, 2026 | 53.2 | 32.5 | 0.0 | 5,171 | Aircraft Noise Complaint | 459 | 1,282 |
-| Thu Dec 3, 2026 | 56.8 | 44.8 | 0.0 | 6,035 | Aircraft Noise Complaint | 1,331 | 1,690 |
-| Fri Dec 4, 2026 | 54.5 | 47.1 | 3.3 | 4,911 | Aircraft Noise Complaint | 1,135 | 1,474 |
-| Sat Dec 5, 2026 | 54.3 | 48.2 | 0.0 | 3,603 | Aircraft Noise Complaint | 1,107 | 922 |
-| Sun Dec 6, 2026 | 48.7 | 33.4 | 15.9 | 1,547 | Aircraft Noise Complaint | 493 | 374 |
+| Thu Dec 3, 2026 | 56.8 | 44.8 | 0.0 | 6,035 | Aircraft Noise Complaint | 1,331 | 1,694 |
+| Fri Dec 4, 2026 | 54.5 | 47.1 | 3.3 | 4,911 | Aircraft Noise Complaint | 1,135 | 1,483 |
+| Sat Dec 5, 2026 | 54.3 | 48.2 | 0.0 | 3,277 | Aircraft Noise Complaint | 1,038 | 900 |
 
 ## Top request types this week
 
 Not counting "311 INFORMATION ONLY CALL".
 
-1. Aircraft Noise Complaint: 6,408
-2. Graffiti Removal Request: 2,070
-3. Tree Trim Request (NO LONGER BEING ACCEPTED): 1,426
-4. Garbage Cart Maintenance: 978
-5. Abandoned Vehicle Complaint: 878
+1. Aircraft Noise Complaint: 5,211
+2. Graffiti Removal Request: 1,607
+3. Tree Trim Request (NO LONGER BEING ACCEPTED): 1,263
+4. Garbage Cart Maintenance: 750
+5. Water Lead Test Kit Request: 690
 
 ## Open and closed
 
-25.2% of this week's requests are still open (7,898) and 74.8% are closed (23,415).
+26.0% of this week's requests are still open (6,416) and 74.0% are closed (18,254).
 
 ## Weather
 
-The rainiest day was Sun Dec 6, 2026 with 15.9 mm. The warmest day was Thu Dec 3, 2026 with a high of 56.8°F.
+The rainiest day was Fri Dec 4, 2026 with 3.3 mm. The warmest day was Thu Dec 3, 2026 with a high of 56.8°F.
 
 ## Trends
 
 From the committed history in `data/history/`: 25 complete days, Wed Nov 11, 2026 to Sat Dec 5, 2026.
 
-- Today so far (Sun Dec 6, 2026): 1,547 requests. This is partial; the day joins history once it is complete.
 - Latest complete day (Sat Dec 5, 2026): 3,603 requests.
 - 7-day total (Sun Nov 29, 2026 to Sat Dec 5, 2026): 31,751 requests.
 - Day over day: +25.3% (Sat Dec 5, 2026, 3,603 vs Fri Dec 4, 2026, 2,875).
@@ -81,4 +78,4 @@ Top community areas from Sun Nov 29, 2026 to Sat Dec 5, 2026 (7 complete days fr
 
 ---
 
-Generated Sun Dec 6, 2026 at 1:45 PM Chicago time (CST). Today's count (Sun Dec 6, 2026) is partial because the day is not over yet. These numbers refresh daily.
+Generated Mon Dec 7, 2026 at 7:04 PM Chicago time (CST). The most recent day's count is partial because the day is not over yet. These numbers refresh daily.
