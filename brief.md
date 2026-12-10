@@ -1,81 +1,73 @@
-# Chicago Morning Brief: Mon Dec 7, 2026
+# Chicago Morning Brief: Wed Dec 9, 2026
 
-Chicago logged 24,670 requests to 311 from Tue Dec 1, 2026 to Sat Dec 5, 2026. The busiest day was Thu Dec 3, 2026 with 6,035 requests.
+Chicago logged 19,031 requests to 311 from Thu Dec 3, 2026 to Mon Dec 7, 2026. The busiest day was Thu Dec 3, 2026 with 6,035 requests.
 
 ## Day by day
 
 | Date | High (°F) | Low (°F) | Precip (mm) | Requests | Top request type | Top type count | Open |
 |---|---:|---:|---:|---:|---|---:|---:|
-| Tue Dec 1, 2026 | 43.9 | 31.1 | 0.0 | 5,276 | Aircraft Noise Complaint | 1,248 | 1,057 |
-| Wed Dec 2, 2026 | 53.2 | 32.5 | 0.0 | 5,171 | Aircraft Noise Complaint | 459 | 1,282 |
-| Thu Dec 3, 2026 | 56.8 | 44.8 | 0.0 | 6,035 | Aircraft Noise Complaint | 1,331 | 1,694 |
-| Fri Dec 4, 2026 | 54.5 | 47.1 | 3.3 | 4,911 | Aircraft Noise Complaint | 1,135 | 1,483 |
-| Sat Dec 5, 2026 | 54.3 | 48.2 | 0.0 | 3,277 | Aircraft Noise Complaint | 1,038 | 900 |
+| Thu Dec 3, 2026 | 56.8 | 44.8 | 0.0 | 6,035 | Aircraft Noise Complaint | 1,331 | 1,690 |
+| Fri Dec 4, 2026 | 54.5 | 47.1 | 3.3 | 4,911 | Aircraft Noise Complaint | 1,135 | 1,470 |
+| Sat Dec 5, 2026 | 54.3 | 48.2 | 0.0 | 3,603 | Aircraft Noise Complaint | 1,107 | 911 |
+| Sun Dec 6, 2026 | 48.6 | 36.7 | 14.8 | 4,469 | Aircraft Noise Complaint | 1,817 | 977 |
+| Mon Dec 7, 2026 | 40.5 | 31.6 | 0.0 | 13 | Stray Animal Complaint | 1 | 1 |
 
 ## Top request types this week
 
 Not counting "311 INFORMATION ONLY CALL".
 
-1. Aircraft Noise Complaint: 5,211
-2. Graffiti Removal Request: 1,607
-3. Tree Trim Request (NO LONGER BEING ACCEPTED): 1,263
-4. Garbage Cart Maintenance: 750
-5. Water Lead Test Kit Request: 690
+1. Aircraft Noise Complaint: 5,390
+2. Graffiti Removal Request: 1,112
+3. Tree Trim Request (NO LONGER BEING ACCEPTED): 641
+4. Water Lead Test Kit Request: 563
+5. Garbage Cart Maintenance: 435
 
 ## Open and closed
 
-26.0% of this week's requests are still open (6,416) and 74.0% are closed (18,254).
+26.5% of this week's requests are still open (5,049) and 73.5% are closed (13,982).
 
 ## Weather
 
-The rainiest day was Fri Dec 4, 2026 with 3.3 mm. The warmest day was Thu Dec 3, 2026 with a high of 56.8°F.
+The rainiest day was Sun Dec 6, 2026 with 14.8 mm. The warmest day was Thu Dec 3, 2026 with a high of 56.8°F.
 
 ## Trends
 
-From the committed history in `data/history/`: 25 complete days, Wed Nov 11, 2026 to Sat Dec 5, 2026.
+From the committed history in `data/history/`: 27 complete days, Wed Nov 11, 2026 to Mon Dec 7, 2026.
 
-- Latest complete day (Sat Dec 5, 2026): 3,603 requests.
-- 7-day total (Sun Nov 29, 2026 to Sat Dec 5, 2026): 31,751 requests.
-- Day over day: +25.3% (Sat Dec 5, 2026, 3,603 vs Fri Dec 4, 2026, 2,875).
-- Week over week: +1.1% (Sat Dec 5, 2026, 3,603 vs Sat Nov 28, 2026, 3,565).
-- No 30-day trend yet: history covers 25 complete days.
+- Latest complete day (Mon Dec 7, 2026): 13 requests.
+- 7-day total (Tue Dec 1, 2026 to Mon Dec 7, 2026): 27,442 requests.
+- Day over day: -99.7% (Mon Dec 7, 2026, 13 vs Sun Dec 6, 2026, 4,469).
+- Week over week: -99.7% (Mon Dec 7, 2026, 13 vs Mon Nov 30, 2026, 4,770).
+- No 30-day trend yet: history covers 27 complete days.
 
 ### Type movers
 
-Week over week compares Sat Dec 5, 2026 with Sat Nov 28, 2026; day over day compares it with Fri Dec 4, 2026. Only types with at least 20 requests from Sun Nov 29, 2026 to Sat Dec 5, 2026 are included. "Aircraft Noise Complaint" and "311 INFORMATION ONLY CALL" are left out.
+Week over week compares Mon Dec 7, 2026 with Mon Nov 30, 2026; day over day compares it with Sun Dec 6, 2026. Only types with at least 20 requests from Tue Dec 1, 2026 to Mon Dec 7, 2026 are included. "Aircraft Noise Complaint" and "311 INFORMATION ONLY CALL" are left out.
 
 **Gainers**
 
-| Type | 7-day count | Week over week | Day over day |
-|---|---:|---:|---:|
-| Divvy Bike Parking Complaint | 82 | +1100.0% | +200.0% |
-| Business Complaints | 60 | +233.3% | +233.3% |
-| Open Fire Hydrant Complaint | 20 | +166.7% | +700.0% |
-| Street Light Pole Damage Complaint | 49 | +166.7% | +0.0% |
-| Restaurant Complaint | 91 | +160.0% | +8.3% |
+No type grew week over week.
 
 **Decliners**
 
 | Type | 7-day count | Week over week | Day over day |
 |---|---:|---:|---:|
-| Cab Feedback | 78 | -75.0% | -33.3% |
-| Water in Basement Complaint | 48 | -62.5% | -66.7% |
-| Tree Emergency | 123 | -61.9% | -46.7% |
-| Yard Waste Pick-Up Request | 793 | -58.6% | +76.3% |
-| Street Light Out Complaint | 569 | -56.3% | +18.8% |
-
-3 type(s) had no requests on Sat Nov 28, 2026, so no percent change can be computed and they are left out.
+| Abandoned Vehicle Complaint | 692 | -100.0% | -100.0% |
+| Alley Light Out Complaint | 77 | -100.0% | -100.0% |
+| Alley Pothole Complaint | 133 | -100.0% | -100.0% |
+| Blue Recycling Cart | 311 | -100.0% | -100.0% |
+| Building Violation | 360 | -100.0% | -100.0% |
 
 ## Neighborhoods
 
-Top community areas from Sun Nov 29, 2026 to Sat Dec 5, 2026 (7 complete days from history). Shares are of the 22,771 service requests in that span that have a community area (not counting "311 INFORMATION ONLY CALL").
+Top community areas from Tue Dec 1, 2026 to Mon Dec 7, 2026 (7 complete days from history). Shares are of the 19,409 service requests in that span that have a community area (not counting "311 INFORMATION ONLY CALL").
 
-1. O'Hare (area 76): 7,105 requests, 31.2%
-2. West Town (area 24): 707 requests, 3.1%
-3. Logan Square (area 22): 556 requests, 2.4%
-4. Lake View (area 6): 504 requests, 2.2%
-5. Austin (area 25): 477 requests, 2.1%
+1. O'Hare (area 76): 6,590 requests, 34.0%
+2. West Town (area 24): 584 requests, 3.0%
+3. Logan Square (area 22): 444 requests, 2.3%
+4. Lake View (area 6): 404 requests, 2.1%
+5. Near North Side (area 8): 393 requests, 2.0%
 
 ---
 
-Generated Mon Dec 7, 2026 at 7:04 PM Chicago time (CST). The most recent day's count is partial because the day is not over yet. These numbers refresh daily.
+Generated Wed Dec 9, 2026 at 8:05 PM Chicago time (CST). The most recent day's count is partial because the day is not over yet. These numbers refresh daily.
