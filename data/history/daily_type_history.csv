@@ -1932,3 +1932,240 @@ date,sr_type,request_count,closed_count,open_count
 2026-12-06,Wire Basket Request,1,0,1
 2026-12-06,Yard Waste Pick-Up Request,30,0,30
 2026-12-07,Stray Animal Complaint,1,0,1
+2026-12-07,Abandoned Vehicle Complaint,138,45,93
+2026-12-07,Aircraft Noise Complaint,755,755,0
+2026-12-07,Alley Light Out Complaint,21,19,2
+2026-12-07,Alley Pothole Complaint,17,0,17
+2026-12-07,Alley Sewer Inspection Request,3,1,2
+2026-12-07,Animal In Trap Complaint,1,1,0
+2026-12-07,Bee/Wasp Removal,1,1,0
+2026-12-07,Bicycle Request/Complaint,1,1,0
+2026-12-07,Blue Recycling Cart,76,3,73
+2026-12-07,Building Violation,70,26,44
+2026-12-07,Buildings - Plumbing Violation,28,3,25
+2026-12-07,Business Complaints,8,1,7
+2026-12-07,Cab Feedback,8,3,5
+2026-12-07,Check for Leak,22,15,7
+2026-12-07,City Vehicle Sticker Violation,13,5,8
+2026-12-07,Clean Vacant Lot Request,10,6,4
+2026-12-07,Commercial Fire Safety Inspection Request,4,0,4
+2026-12-07,Consumer Fraud Complaint,9,2,7
+2026-12-07,Consumer Retail Business Complaint,2,0,2
+2026-12-07,Coyote Interaction Complaint,13,13,0
+2026-12-07,Dead Animal Pick-Up Request,36,32,4
+2026-12-07,Dead Bird,1,1,0
+2026-12-07,Divvy Bike Parking Complaint,9,9,0
+2026-12-07,E-Scooter Parking Complaint,19,18,1
+2026-12-07,Finance Parking Code Enforcement Review,62,62,0
+2026-12-07,Fly Dumping Complaint,80,35,45
+2026-12-07,Garbage Cart Maintenance,126,2,124
+2026-12-07,Graffiti Removal Request,396,396,0
+2026-12-07,Inaccurate Fuel Pump Complaint,2,0,2
+2026-12-07,Inspect Public Way Request,52,42,10
+2026-12-07,Lead Inspection Request,1,1,0
+2026-12-07,Low Water Pressure Complaint,4,3,1
+2026-12-07,Missed Garbage Pick-Up Complaint,16,11,5
+2026-12-07,No Building Permit and Construction Violation,20,2,18
+2026-12-07,No Water Complaint,10,10,0
+2026-12-07,Nuisance Animal Complaint,20,3,17
+2026-12-07,Open Fire Hydrant Complaint,3,2,1
+2026-12-07,Outdated Merchandise Complaint,2,0,2
+2026-12-07,Paid Sick Leave Violation,2,0,2
+2026-12-07,Pet Wellness Check Request,12,8,4
+2026-12-07,Pothole in Street Complaint,102,30,72
+2026-12-07,Protected Bike Lane - Debris Removal,2,0,2
+2026-12-07,Public Vehicle Complaint,3,3,0
+2026-12-07,Recycling Inspection Request,1,0,1
+2026-12-07,Recycling Pick Up,11,11,0
+2026-12-07,Report an Injured Animal,12,12,0
+2026-12-07,Restaurant Complaint,10,5,5
+2026-12-07,Rodent Baiting/Rat Complaint,117,98,19
+2026-12-07,Sanitation Code Violation,48,33,15
+2026-12-07,Sewer Cave-In Inspection Request,5,3,2
+2026-12-07,Sewer Cleaning Inspection Request,28,12,16
+2026-12-07,Sidewalk Inspection Request,15,0,15
+2026-12-07,Sign Repair Request - All Other Signs,50,15,35
+2026-12-07,Sign Repair Request - Do Not Enter Sign,1,1,0
+2026-12-07,Sign Repair Request - One Way Sign,10,10,0
+2026-12-07,Sign Repair Request - Stop Sign,24,24,0
+2026-12-07,Snow – Uncleared Sidewalk Complaint,1,1,0
+2026-12-07,Street Cleaning Request,29,23,6
+2026-12-07,Street Light On During Day Complaint,2,1,1
+2026-12-07,Street Light Out Complaint,103,75,28
+2026-12-07,Street Light Pole Damage Complaint,11,7,4
+2026-12-07,Street Light Pole Door Missing Complaint,3,2,1
+2026-12-07,Traffic Signal Out Complaint,84,68,16
+2026-12-07,Tree Debris Clean-Up Request,31,13,18
+2026-12-07,Tree Emergency,29,25,4
+2026-12-07,Tree Planting Request,9,0,9
+2026-12-07,Tree Removal Inspection,38,1,37
+2026-12-07,Tree Trim Request (NO LONGER BEING ACCEPTED),153,153,0
+2026-12-07,Vacant/Abandoned Building Complaint,8,0,8
+2026-12-07,Viaduct Light Out Complaint,2,2,0
+2026-12-07,Vicious Animal Complaint,16,16,0
+2026-12-07,Wage Complaint,1,0,1
+2026-12-07,Water Lead Test Kit Request,95,1,94
+2026-12-07,Water Lead Test Visit Request,10,0,10
+2026-12-07,Water On Street Complaint,52,26,26
+2026-12-07,Water Quality Concern,8,5,3
+2026-12-07,Water in Basement Complaint,21,20,1
+2026-12-07,Wire Basket Request,2,1,1
+2026-12-07,Yard Waste Pick-Up Request,92,75,17
+2026-12-08,Abandoned Vehicle Complaint,153,58,95
+2026-12-08,Aircraft Noise Complaint,656,656,0
+2026-12-08,Alley Light Out Complaint,12,10,2
+2026-12-08,Alley Pothole Complaint,21,4,17
+2026-12-08,Alley Sewer Inspection Request,4,0,4
+2026-12-08,Bee/Wasp Removal,2,2,0
+2026-12-08,Bicycle Request/Complaint,1,0,1
+2026-12-08,Blue Recycling Cart,86,0,86
+2026-12-08,Building Violation,77,16,61
+2026-12-08,Buildings - Plumbing Violation,17,0,17
+2026-12-08,Bungalow/Vintage Home Information Request,1,1,0
+2026-12-08,Business Complaints,10,0,10
+2026-12-08,Cab Feedback,8,2,6
+2026-12-08,Cable TV Complaint,1,0,1
+2026-12-08,Check for Leak,40,24,16
+2026-12-08,City Vehicle Sticker Violation,18,4,14
+2026-12-08,Clean Vacant Lot Request,8,3,5
+2026-12-08,Consumer Fraud Complaint,2,0,2
+2026-12-08,Consumer Retail Business Complaint,5,0,5
+2026-12-08,Coyote Interaction Complaint,5,5,0
+2026-12-08,Dead Animal Pick-Up Request,38,33,5
+2026-12-08,Dead Bird,1,0,1
+2026-12-08,Divvy Bike Parking Complaint,6,6,0
+2026-12-08,E-Scooter Parking Complaint,18,17,1
+2026-12-08,Finance Parking Code Enforcement Review,54,54,0
+2026-12-08,Fly Dumping Complaint,57,25,32
+2026-12-08,Garbage Cart Maintenance,185,2,183
+2026-12-08,Graffiti Removal Request,169,166,3
+2026-12-08,Inspect Public Way Request,55,35,20
+2026-12-08,Low Water Pressure Complaint,8,6,2
+2026-12-08,Missed Garbage Pick-Up Complaint,12,8,4
+2026-12-08,No Building Permit and Construction Violation,11,0,11
+2026-12-08,No Water Complaint,5,5,0
+2026-12-08,Nuisance Animal Complaint,13,1,12
+2026-12-08,Open Fire Hydrant Complaint,2,2,0
+2026-12-08,Paid Sick Leave Violation,2,0,2
+2026-12-08,Pet Wellness Check Request,8,3,5
+2026-12-08,Porch Inspection Request,3,0,3
+2026-12-08,Pothole in Street Complaint,74,9,65
+2026-12-08,Protected Bike Lane - Debris Removal,1,0,1
+2026-12-08,Public Vehicle Complaint,1,0,1
+2026-12-08,Pushcart Food Vendor Complaint,1,0,1
+2026-12-08,Recycling Inspection Request,1,0,1
+2026-12-08,Recycling Pick Up,21,19,2
+2026-12-08,Report an Injured Animal,13,13,0
+2026-12-08,Restaurant Complaint,17,7,10
+2026-12-08,Rodent Baiting/Rat Complaint,122,73,49
+2026-12-08,Sanitation Code Violation,28,22,6
+2026-12-08,Sewer Cave-In Inspection Request,6,4,2
+2026-12-08,Sewer Cleaning Inspection Request,35,17,18
+2026-12-08,Shared Housing/Vacation Rental Complaint,2,1,1
+2026-12-08,Sidewalk Inspection Request,17,0,17
+2026-12-08,Sign Repair Request - All Other Signs,45,14,31
+2026-12-08,Sign Repair Request - Do Not Enter Sign,3,3,0
+2026-12-08,Sign Repair Request - One Way Sign,13,13,0
+2026-12-08,Sign Repair Request - Stop Sign,9,9,0
+2026-12-08,Stray Animal Complaint,25,15,10
+2026-12-08,Street Cleaning Request,25,23,2
+2026-12-08,Street Light On During Day Complaint,3,3,0
+2026-12-08,Street Light Out Complaint,93,65,28
+2026-12-08,Street Light Pole Damage Complaint,6,5,1
+2026-12-08,Tobacco - General Complaint,3,0,3
+2026-12-08,Traffic Signal Out Complaint,97,84,13
+2026-12-08,Tree Debris Clean-Up Request,47,12,35
+2026-12-08,Tree Emergency,14,11,3
+2026-12-08,Tree Planting Request,11,0,11
+2026-12-08,Tree Removal Inspection,30,2,28
+2026-12-08,Tree Trim Request (NO LONGER BEING ACCEPTED),353,353,0
+2026-12-08,Vacant/Abandoned Building Complaint,8,2,6
+2026-12-08,Viaduct Light Out Complaint,1,0,1
+2026-12-08,Vicious Animal Complaint,15,14,1
+2026-12-08,Wage Complaint,2,0,2
+2026-12-08,Water Lead Test Kit Request,59,2,57
+2026-12-08,Water Lead Test Visit Request,7,0,7
+2026-12-08,Water On Street Complaint,21,9,12
+2026-12-08,Water Quality Concern,3,3,0
+2026-12-08,Water in Basement Complaint,11,10,1
+2026-12-08,Wire Basket Request,4,3,1
+2026-12-08,Yard Waste Pick-Up Request,94,69,25
+2026-12-09,Abandoned Vehicle Complaint,132,36,96
+2026-12-09,Aircraft Noise Complaint,692,692,0
+2026-12-09,Alley Light Out Complaint,26,13,13
+2026-12-09,Alley Pothole Complaint,31,2,29
+2026-12-09,Alley Sewer Inspection Request,4,1,3
+2026-12-09,Bee/Wasp Removal,5,0,5
+2026-12-09,Bicycle Request/Complaint,2,2,0
+2026-12-09,Blue Recycling Cart,86,6,80
+2026-12-09,Building Violation,73,9,64
+2026-12-09,Buildings - Plumbing Violation,38,0,38
+2026-12-09,Business Complaints,9,1,8
+2026-12-09,Cab Feedback,5,0,5
+2026-12-09,Cable TV Complaint,1,0,1
+2026-12-09,Check for Leak,23,15,8
+2026-12-09,City Vehicle Sticker Violation,12,4,8
+2026-12-09,Clean Vacant Lot Request,8,2,6
+2026-12-09,Commercial Fire Safety Inspection Request,1,0,1
+2026-12-09,Consumer Fraud Complaint,2,1,1
+2026-12-09,Consumer Retail Business Complaint,5,0,5
+2026-12-09,Coyote Interaction Complaint,7,7,0
+2026-12-09,Dead Animal Pick-Up Request,34,26,8
+2026-12-09,Dead Bird,1,0,1
+2026-12-09,Divvy Bike Parking Complaint,4,4,0
+2026-12-09,E-Scooter Parking Complaint,19,18,1
+2026-12-09,Finance Parking Code Enforcement Review,56,56,0
+2026-12-09,Fly Dumping Complaint,86,24,62
+2026-12-09,Garbage Cart Maintenance,160,4,156
+2026-12-09,Graffiti Removal Request,474,455,19
+2026-12-09,Ice and Snow Removal Request,2,2,0
+2026-12-09,Inaccurate Fuel Pump Complaint,1,0,1
+2026-12-09,Inspect Public Way Request,45,25,20
+2026-12-09,Lead Inspection Request,2,2,0
+2026-12-09,Low Water Pressure Complaint,3,2,1
+2026-12-09,Missed Garbage Pick-Up Complaint,21,13,8
+2026-12-09,No Building Permit and Construction Violation,18,0,18
+2026-12-09,No Water Complaint,6,6,0
+2026-12-09,Nuisance Animal Complaint,8,3,5
+2026-12-09,Open Fire Hydrant Complaint,1,1,0
+2026-12-09,Paid Sick Leave Violation,1,0,1
+2026-12-09,Pet Wellness Check Request,8,5,3
+2026-12-09,Pothole in Street Complaint,66,6,60
+2026-12-09,Protected Bike Lane - Debris Removal,2,0,2
+2026-12-09,Public Vehicle Complaint,1,1,0
+2026-12-09,Recycling Inspection Request,1,0,1
+2026-12-09,Recycling Pick Up,13,13,0
+2026-12-09,Report an Injured Animal,20,19,1
+2026-12-09,Restaurant Complaint,19,4,15
+2026-12-09,Rodent Baiting/Rat Complaint,94,38,56
+2026-12-09,Sanitation Code Violation,38,25,13
+2026-12-09,Sewer Cave-In Inspection Request,16,3,13
+2026-12-09,Sewer Cleaning Inspection Request,21,9,12
+2026-12-09,Sidewalk Café/Outdoor Dining Complaint,1,0,1
+2026-12-09,Sidewalk Inspection Request,24,0,24
+2026-12-09,Sign Repair Request - All Other Signs,47,10,37
+2026-12-09,Sign Repair Request - One Way Sign,2,2,0
+2026-12-09,Sign Repair Request - Stop Sign,6,6,0
+2026-12-09,Stray Animal Complaint,32,24,8
+2026-12-09,Street Cleaning Request,30,15,15
+2026-12-09,Street Light On During Day Complaint,6,3,3
+2026-12-09,Street Light Out Complaint,121,51,70
+2026-12-09,Street Light Pole Damage Complaint,10,7,3
+2026-12-09,Street Light Pole Door Missing Complaint,2,0,2
+2026-12-09,Traffic Signal Out Complaint,65,49,16
+2026-12-09,Tree Debris Clean-Up Request,29,6,23
+2026-12-09,Tree Emergency,21,15,6
+2026-12-09,Tree Planting Request,228,0,228
+2026-12-09,Tree Removal Inspection,35,1,34
+2026-12-09,Tree Trim Request (NO LONGER BEING ACCEPTED),325,325,0
+2026-12-09,Vacant/Abandoned Building Complaint,16,1,15
+2026-12-09,Viaduct Light Out Complaint,1,0,1
+2026-12-09,Vicious Animal Complaint,16,14,2
+2026-12-09,Wage Complaint,5,0,5
+2026-12-09,Water Lead Test Kit Request,59,0,59
+2026-12-09,Water Lead Test Visit Request,6,0,6
+2026-12-09,Water On Street Complaint,15,5,10
+2026-12-09,Water Quality Concern,2,0,2
+2026-12-09,Water in Basement Complaint,5,5,0
+2026-12-09,Wire Basket Request,2,2,0
+2026-12-09,Yard Waste Pick-Up Request,84,57,27
