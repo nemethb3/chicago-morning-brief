@@ -1,32 +1,32 @@
-# Chicago Morning Brief: Wed Dec 16, 2026
+# Chicago Morning Brief: Fri Dec 18, 2026
 
-Chicago logged 31,152 requests to 311 from Thu Dec 10, 2026 to Wed Dec 16, 2026. The busiest day was Tue Dec 15, 2026 with 5,896 requests.
+Chicago logged 29,355 requests to 311 from Sat Dec 12, 2026 to Fri Dec 18, 2026. The busiest day was Tue Dec 15, 2026 with 5,896 requests.
 
 ## Day by day
 
 | Date | High (°F) | Low (°F) | Precip (mm) | Requests | Top request type | Top type count | Open |
 |---|---:|---:|---:|---:|---|---:|---:|
-| Thu Dec 10, 2026 | 43.2 | 30.9 | 0.0 | 4,997 | Aircraft Noise Complaint | 1,000 | 775 |
-| Fri Dec 11, 2026 | 41.7 | 28.9 | 0.0 | 5,274 | Aircraft Noise Complaint | 1,438 | 722 |
-| Sat Dec 12, 2026 | 55.8 | 35.2 | 0.8 | 3,843 | Aircraft Noise Complaint | 748 | 796 |
-| Sun Dec 13, 2026 | 42.1 | 30.6 | 0.0 | 3,876 | Aircraft Noise Complaint | 1,096 | 593 |
-| Mon Dec 14, 2026 | 35.1 | 29.8 | 8.0 | 5,402 | Aircraft Noise Complaint | 1,351 | 1,053 |
-| Tue Dec 15, 2026 | 32.4 | 22.8 | 0.4 | 5,896 | Aircraft Noise Complaint | 1,342 | 1,587 |
-| Wed Dec 16, 2026 | 31.6 | 18.3 | 0.0 | 1,864 | Aircraft Noise Complaint | 310 | 705 |
+| Sat Dec 12, 2026 | 55.8 | 35.2 | 0.8 | 3,843 | Aircraft Noise Complaint | 748 | 728 |
+| Sun Dec 13, 2026 | 42.1 | 30.6 | 0.0 | 3,876 | Aircraft Noise Complaint | 1,096 | 497 |
+| Mon Dec 14, 2026 | 35.1 | 29.8 | 8.0 | 5,402 | Aircraft Noise Complaint | 1,351 | 899 |
+| Tue Dec 15, 2026 | 32.4 | 22.8 | 0.4 | 5,896 | Aircraft Noise Complaint | 1,342 | 1,288 |
+| Wed Dec 16, 2026 | 32.9 | 18.3 | 0.0 | 4,240 | Aircraft Noise Complaint | 882 | 855 |
+| Thu Dec 17, 2026 | 32.9 | 28.8 | 0.8 | 4,759 | Aircraft Noise Complaint | 818 | 1,244 |
+| Fri Dec 18, 2026 | 33.1 | 28.6 | 0.0 | 1,339 | Aircraft Noise Complaint | 274 | 457 |
 
 ## Top request types this week
 
 Not counting "311 INFORMATION ONLY CALL".
 
-1. Aircraft Noise Complaint: 7,285
-2. Graffiti Removal Request: 1,953
-3. Tree Trim Request (NO LONGER BEING ACCEPTED): 1,129
-4. Abandoned Vehicle Complaint: 769
-5. Tree Planting Request: 741
+1. Aircraft Noise Complaint: 6,511
+2. Graffiti Removal Request: 1,970
+3. Tree Planting Request: 917
+4. Abandoned Vehicle Complaint: 744
+5. Garbage Cart Maintenance: 631
 
 ## Open and closed
 
-20.0% of this week's requests are still open (6,231) and 80.0% are closed (24,921).
+20.3% of this week's requests are still open (5,968) and 79.7% are closed (23,387).
 
 ## Weather
 
@@ -34,50 +34,50 @@ The rainiest day was Mon Dec 14, 2026 with 8.0 mm. The warmest day was Sat Dec 1
 
 ## Trends
 
-From the committed history in `data/history/`: 35 complete days, Wed Nov 11, 2026 to Tue Dec 15, 2026.
+From the committed history in `data/history/`: 37 complete days, Wed Nov 11, 2026 to Thu Dec 17, 2026.
 
-- Today so far (Wed Dec 16, 2026): 1,864 requests. This is partial; the day joins history once it is complete.
-- Latest complete day (Tue Dec 15, 2026): 5,896 requests.
-- 7-day total (Wed Dec 9, 2026 to Tue Dec 15, 2026): 34,644 requests.
-- Day over day: +9.1% (Tue Dec 15, 2026, 5,896 vs Mon Dec 14, 2026, 5,402).
-- Week over week: +24.8% (Tue Dec 15, 2026, 5,896 vs Tue Dec 8, 2026, 4,726).
+- Today so far (Fri Dec 18, 2026): 1,339 requests. This is partial; the day joins history once it is complete.
+- Latest complete day (Thu Dec 17, 2026): 4,759 requests.
+- 7-day total (Fri Dec 11, 2026 to Thu Dec 17, 2026): 33,290 requests.
+- Day over day: +12.2% (Thu Dec 17, 2026, 4,759 vs Wed Dec 16, 2026, 4,240).
+- Week over week: -4.8% (Thu Dec 17, 2026, 4,759 vs Thu Dec 10, 2026, 4,997).
 
 ### Type movers
 
-Week over week compares Tue Dec 15, 2026 with Tue Dec 8, 2026; day over day compares it with Mon Dec 14, 2026. Only types with at least 20 requests from Wed Dec 9, 2026 to Tue Dec 15, 2026 are included. "Aircraft Noise Complaint" and "311 INFORMATION ONLY CALL" are left out.
+Week over week compares Thu Dec 17, 2026 with Thu Dec 10, 2026; day over day compares it with Wed Dec 16, 2026. Only types with at least 20 requests from Fri Dec 11, 2026 to Thu Dec 17, 2026 are included. "Aircraft Noise Complaint" and "311 INFORMATION ONLY CALL" are left out.
 
 **Gainers**
 
 | Type | 7-day count | Week over week | Day over day |
 |---|---:|---:|---:|
-| Tree Planting Request | 963 | +3363.6% | +7520.0% |
-| Street Light On During Day Complaint | 25 | +366.7% | n/a |
-| Tree Emergency | 202 | +214.3% | +22.2% |
-| Tree Removal Inspection | 317 | +126.7% | -9.3% |
-| Alley Light Out Complaint | 171 | +125.0% | +50.0% |
+| Tree Planting Request | 873 | +1163.6% | +1290.0% |
+| Wire Basket Request | 25 | +600.0% | n/a |
+| Open Fire Hydrant Complaint | 20 | +200.0% | +200.0% |
+| Street Light On During Day Complaint | 26 | +200.0% | -40.0% |
+| Water Lead Test Kit Request | 426 | +135.4% | +91.5% |
 
 **Decliners**
 
 | Type | 7-day count | Week over week | Day over day |
 |---|---:|---:|---:|
-| Clean Vacant Lot Request | 41 | -75.0% | -75.0% |
-| City Vehicle Sticker Violation | 98 | -72.2% | -70.6% |
-| Street Cleaning Request | 128 | -68.0% | -46.7% |
-| Check for Leak | 129 | -62.5% | -34.8% |
-| Coyote Interaction Complaint | 51 | -60.0% | -71.4% |
+| Tree Trim Request (NO LONGER BEING ACCEPTED) | 888 | -92.8% | +375.0% |
+| Divvy Bike Parking Complaint | 69 | -85.7% | -75.0% |
+| Alley Pothole Complaint | 103 | -66.7% | -57.9% |
+| Alley Light Out Complaint | 133 | -64.0% | -10.0% |
+| Tree Debris Clean-Up Request | 183 | -61.1% | -54.8% |
 
-3 type(s) had no requests on Tue Dec 8, 2026, so no percent change can be computed and they are left out.
+2 type(s) had no requests on Thu Dec 10, 2026, so no percent change can be computed and they are left out.
 
 ## Neighborhoods
 
-Top community areas from Wed Dec 9, 2026 to Tue Dec 15, 2026 (7 complete days from history). Shares are of the 23,557 service requests in that span that have a community area (not counting "311 INFORMATION ONLY CALL").
+Top community areas from Fri Dec 11, 2026 to Thu Dec 17, 2026 (7 complete days from history). Shares are of the 22,390 service requests in that span that have a community area (not counting "311 INFORMATION ONLY CALL").
 
-1. O'Hare (area 76): 7,696 requests, 32.7%
-2. Lower West Side (area 31): 1,210 requests, 5.1%
-3. West Town (area 24): 713 requests, 3.0%
-4. Logan Square (area 22): 567 requests, 2.4%
-5. Lincoln Park (area 7): 553 requests, 2.3%
+1. O'Hare (area 76): 7,712 requests, 34.4%
+2. Lower West Side (area 31): 1,079 requests, 4.8%
+3. West Town (area 24): 676 requests, 3.0%
+4. Logan Square (area 22): 509 requests, 2.3%
+5. Lincoln Park (area 7): 476 requests, 2.1%
 
 ---
 
-Generated Wed Dec 16, 2026 at 2:40 PM Chicago time (CST). Today's count (Wed Dec 16, 2026) is partial because the day is not over yet. These numbers refresh daily.
+Generated Fri Dec 18, 2026 at 11:13 AM Chicago time (CST). Today's count (Fri Dec 18, 2026) is partial because the day is not over yet. These numbers refresh daily.
