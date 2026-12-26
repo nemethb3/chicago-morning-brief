@@ -43,3 +43,4 @@ date,temp_max_f,temp_min_f,precipitation_mm,total_requests,top_request_type,top_
 2026-12-22,55.2,39.7,0.8,4735,Aircraft Noise Complaint,815,1496
 2026-12-23,55.4,26.2,12.9,4217,Aircraft Noise Complaint,811,1216
 2026-12-24,26.2,19.0,0.0,3204,Aircraft Noise Complaint,556,822
+2026-12-25,33.6,19.0,0.0,2169,Aircraft Noise Complaint,531,413
